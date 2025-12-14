@@ -14,4 +14,4 @@ AI漫畫封面相似度推薦系統
 3. 瀏覽器打開 http://127.0.0.1:5000
 
 ## 網站截圖
-（這裡放你截圖，上傳圖片後 GitHub 會自動顯示）
+https://images.plurk.com/1jidexyh5900ZOml1IP1fC.png
